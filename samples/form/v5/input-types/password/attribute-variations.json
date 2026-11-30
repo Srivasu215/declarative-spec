@@ -1,0 +1,9 @@
+[
+  {
+    "variation": "readonly",
+    "attributes": {
+      "readonly": true
+    },
+    "note": "A read-only password field."
+  }
+]

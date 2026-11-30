@@ -1,0 +1,225 @@
+{
+  "commonInputAttributes": [
+    "name",
+    "value (not applicable to image)",
+    "disabled",
+    "form"
+  ],
+  "globalAttributesDemonstrated": [
+    "id",
+    "class",
+    "title",
+    "tabindex"
+  ],
+  "conditionalAttributes": {
+    "autofocus": "all input types except hidden",
+    "autocapitalize": "all except url, email, password"
+  },
+  "typeSpecificAttributes": {
+    "hidden": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname"
+    ],
+    "text": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "search": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "tel": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "url": [
+      "dirname",
+      "autocomplete",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "email": [
+      "dirname",
+      "autocomplete",
+      "list",
+      "maxlength",
+      "minlength",
+      "multiple",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "password": [
+      "autocomplete",
+      "dirname",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "date": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "month": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "week": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "time": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "datetime-local": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "number": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "placeholder",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "range": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "step"
+    ],
+    "color": [
+      "alpha",
+      "autocapitalize",
+      "autocomplete",
+      "colorspace",
+      "list"
+    ],
+    "checkbox": [
+      "checked",
+      "required",
+      "switch"
+    ],
+    "radio": [
+      "checked",
+      "required"
+    ],
+    "file": [
+      "accept",
+      "capture",
+      "multiple",
+      "required"
+    ],
+    "submit": [
+      "formaction",
+      "formenctype",
+      "formmethod",
+      "formnovalidate",
+      "formtarget"
+    ],
+    "image": [
+      "alt",
+      "formaction",
+      "formenctype",
+      "formmethod",
+      "formnovalidate",
+      "formtarget",
+      "height",
+      "src",
+      "width"
+    ],
+    "reset": [],
+    "button": [
+      "popovertarget",
+      "popovertargetaction"
+    ]
+  },
+  "notes": [
+    "The switch attribute is experimental and applies to checkbox inputs.",
+    "The alpha and colorspace attributes are experimental and apply to color inputs.",
+    "The capture attribute comes from the HTML Media Capture specification and applies to file inputs.",
+    "Boolean attributes are enabled by presence; false values must be omitted from rendered HTML rather than serialized as the string false.",
+    "The value attribute does not apply to image inputs."
+  ],
+  "references": [
+    "https://html.spec.whatwg.org/multipage/input.html",
+    "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "templateKey": "buildFormFieldNative_time",
+  "columnName": "sample_time",
+  "label": "Time",
+  "type": "time",
+  "name": "sample_time",
+  "value": "09:30",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "list": "time-options",
+  "min": "08:00",
+  "max": "18:00",
+  "step": 900,
+  "required": true
+}

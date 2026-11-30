@@ -1,0 +1,18 @@
+{
+  "templateKey": "buildFormFieldNative_tel",
+  "columnName": "sample_tel",
+  "label": "Tel",
+  "type": "tel",
+  "name": "sample_tel",
+  "value": "+91-9876543210",
+  "autocapitalize": "off",
+  "autocomplete": "tel",
+  "dirname": "phoneDirection",
+  "list": "phone-prefixes",
+  "maxlength": 16,
+  "minlength": 10,
+  "pattern": "[+0-9 -]+",
+  "placeholder": "Contact number",
+  "required": true,
+  "size": 20
+}

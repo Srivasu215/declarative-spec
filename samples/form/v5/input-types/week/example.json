@@ -1,0 +1,14 @@
+{
+  "templateKey": "buildFormFieldNative_week",
+  "columnName": "sample_week",
+  "label": "Week",
+  "type": "week",
+  "name": "sample_week",
+  "value": "2026-W50",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "list": "week-options",
+  "min": "2026-W01",
+  "max": "2027-W52",
+  "step": 1
+}

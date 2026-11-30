@@ -1,0 +1,8 @@
+{
+  "templateKey": "buildFormFieldNative_reset",
+  "columnName": "sample_reset",
+  "label": "Reset",
+  "type": "reset",
+  "name": "sample_reset",
+  "value": "Clear form"
+}

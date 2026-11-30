@@ -1,0 +1,14 @@
+{
+  "templateKey": "buildFormFieldNative_datetime_local",
+  "columnName": "sample_datetime_local",
+  "label": "Datetime Local",
+  "type": "datetime-local",
+  "name": "sample_datetime_local",
+  "value": "2026-12-15T09:30",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "list": "datetime-options",
+  "min": "2026-01-01T00:00",
+  "max": "2027-12-31T23:59",
+  "step": 60
+}

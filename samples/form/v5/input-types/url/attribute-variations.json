@@ -1,0 +1,16 @@
+[
+  {
+    "variation": "required",
+    "attributes": {
+      "required": true
+    },
+    "note": "A required URL field."
+  },
+  {
+    "variation": "readonly",
+    "attributes": {
+      "readonly": true
+    },
+    "note": "A read-only URL field."
+  }
+]

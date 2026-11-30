@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hidden — declarative-spec V5</title><style>body{font:16px/1.55 system-ui,sans-serif;background:#f3f6fb;color:#182337;margin:0}main{max-width:900px;margin:36px auto;background:white;padding:30px;border-radius:18px;box-shadow:0 12px 38px #17233a12}label{display:block;font-weight:650;margin:14px 0 6px}input{font:inherit;padding:9px;border:1px solid #aab5c5;border-radius:7px;max-width:100%}pre{background:#111c2d;color:#e9f0fa;padding:18px;border-radius:10px;overflow:auto}a{color:#2459a6}</style></head><body><main><p><a href="../../index.html">← All 22 input types</a></p><h1>Hidden</h1><p>Template key: <code>buildFormFieldNative_hidden</code></p><h2>Native HTML preview</h2><form onsubmit="event.preventDefault();alert('Demo only — no data submitted')"><input value="ORD-2026-0042" autocapitalize="off" autocomplete="off" dirname="hiddenDirection" id="sample_hidden" name="sample_hidden" type="hidden"><p><button type="submit">Test native behavior</button></p></form><h2>External column object</h2><pre>{
+  &quot;templateKey&quot;: &quot;buildFormFieldNative_hidden&quot;,
+  &quot;columnName&quot;: &quot;sample_hidden&quot;,
+  &quot;label&quot;: &quot;Hidden&quot;,
+  &quot;type&quot;: &quot;hidden&quot;,
+  &quot;name&quot;: &quot;sample_hidden&quot;,
+  &quot;value&quot;: &quot;ORD-2026-0042&quot;,
+  &quot;autocapitalize&quot;: &quot;off&quot;,
+  &quot;autocomplete&quot;: &quot;off&quot;,
+  &quot;dirname&quot;: &quot;hiddenDirection&quot;
+}</pre><h2>Template from V5 spec</h2><pre>{
+  &quot;tagName&quot;: &quot;div&quot;,
+  &quot;attributes&quot;: {
+    &quot;class&quot;: &quot;mb-3&quot;
+  },
+  &quot;children&quot;: [
+    {
+      &quot;tagName&quot;: &quot;label&quot;,
+      &quot;textContent&quot;: &quot;${label}&quot;,
+      &quot;attributes&quot;: {
+        &quot;for&quot;: &quot;${columnName}&quot;,
+        &quot;class&quot;: &quot;form-label fw-semibold&quot;
+      }
+    },
+    {
+      &quot;tagName&quot;: &quot;input&quot;,
+      &quot;attributes&quot;: {
+        &quot;type&quot;: &quot;${type}&quot;,
+        &quot;id&quot;: &quot;${columnName}&quot;,
+        &quot;name&quot;: &quot;${name}&quot;,
+        &quot;class&quot;: &quot;form-control&quot;,
+        &quot;autocapitalize&quot;: &quot;${autocapitalize}&quot;,
+        &quot;autocomplete&quot;: &quot;${autocomplete}&quot;,
+        &quot;dirname&quot;: &quot;${dirname}&quot;,
+        &quot;value&quot;: &quot;${value}&quot;,
+        &quot;disabled&quot;: &quot;${disabled}&quot;,
+        &quot;form&quot;: &quot;${form}&quot;,
+        &quot;title&quot;: &quot;${title}&quot;,
+        &quot;tabindex&quot;: &quot;${tabindex}&quot;
+      }
+    }
+  ]
+}</pre><p><a href="example.json">Raw example JSON</a> · <a href="../../../../../src/v5/spec.json">V5 spec.json</a></p></main></body></html>

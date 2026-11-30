@@ -1,0 +1,18 @@
+{
+  "templateKey": "buildFormFieldNative_text",
+  "columnName": "sample_text",
+  "label": "Text",
+  "type": "text",
+  "name": "sample_text",
+  "value": "KeshavSoft",
+  "autocapitalize": "words",
+  "autocomplete": "organization",
+  "dirname": "companyDirection",
+  "list": "company-options",
+  "maxlength": 80,
+  "minlength": 2,
+  "pattern": "[A-Za-z ]+",
+  "placeholder": "Company name",
+  "required": true,
+  "size": 32
+}

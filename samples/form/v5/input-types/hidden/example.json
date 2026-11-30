@@ -1,0 +1,11 @@
+{
+  "templateKey": "buildFormFieldNative_hidden",
+  "columnName": "sample_hidden",
+  "label": "Hidden",
+  "type": "hidden",
+  "name": "sample_hidden",
+  "value": "ORD-2026-0042",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "dirname": "hiddenDirection"
+}

@@ -1,0 +1,13 @@
+{
+  "templateKey": "buildFormFieldNative_color",
+  "columnName": "sample_color",
+  "label": "Color",
+  "type": "color",
+  "name": "sample_color",
+  "value": "#3366cc",
+  "alpha": true,
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "colorspace": "display-p3",
+  "list": "brand-colors"
+}

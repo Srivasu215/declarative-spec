@@ -1,0 +1,9 @@
+[
+  {
+    "variation": "readonly",
+    "attributes": {
+      "readonly": true
+    },
+    "note": "Read-only text field; required is intentionally not combined with readonly."
+  }
+]

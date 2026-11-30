@@ -1,0 +1,14 @@
+{
+  "templateKey": "buildFormFieldNative_range",
+  "columnName": "sample_range",
+  "label": "Range",
+  "type": "range",
+  "name": "sample_range",
+  "value": 65,
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "list": "rating-options",
+  "min": 0,
+  "max": 100,
+  "step": 5
+}

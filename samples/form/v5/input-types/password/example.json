@@ -1,0 +1,16 @@
+{
+  "templateKey": "buildFormFieldNative_password",
+  "columnName": "sample_password",
+  "label": "Password",
+  "type": "password",
+  "name": "sample_password",
+  "value": "SamplePassphrase!2026",
+  "autocomplete": "new-password",
+  "dirname": "passwordDirection",
+  "maxlength": 128,
+  "minlength": 12,
+  "pattern": ".{12,}",
+  "placeholder": "At least 12 characters",
+  "required": true,
+  "size": 28
+}

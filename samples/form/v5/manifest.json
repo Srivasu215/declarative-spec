@@ -1,0 +1,240 @@
+{
+  "sourceVersion": "v4",
+  "newVersion": "v5",
+  "preservedOriginalTemplate": "buildFormField",
+  "addedTemplates": {
+    "hidden": "buildFormFieldNative_hidden",
+    "text": "buildFormFieldNative_text",
+    "search": "buildFormFieldNative_search",
+    "tel": "buildFormFieldNative_tel",
+    "url": "buildFormFieldNative_url",
+    "email": "buildFormFieldNative_email",
+    "password": "buildFormFieldNative_password",
+    "date": "buildFormFieldNative_date",
+    "month": "buildFormFieldNative_month",
+    "week": "buildFormFieldNative_week",
+    "time": "buildFormFieldNative_time",
+    "datetime-local": "buildFormFieldNative_datetime_local",
+    "number": "buildFormFieldNative_number",
+    "range": "buildFormFieldNative_range",
+    "color": "buildFormFieldNative_color",
+    "checkbox": "buildFormFieldNative_checkbox",
+    "radio": "buildFormFieldNative_radio",
+    "file": "buildFormFieldNative_file",
+    "submit": "buildFormFieldNative_submit",
+    "image": "buildFormFieldNative_image",
+    "reset": "buildFormFieldNative_reset",
+    "button": "buildFormFieldNative_button"
+  },
+  "typeSpecificAttributes": {
+    "hidden": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname"
+    ],
+    "text": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "search": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "tel": [
+      "autocapitalize",
+      "autocomplete",
+      "dirname",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "url": [
+      "dirname",
+      "autocomplete",
+      "list",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "email": [
+      "dirname",
+      "autocomplete",
+      "list",
+      "maxlength",
+      "minlength",
+      "multiple",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "password": [
+      "autocomplete",
+      "dirname",
+      "maxlength",
+      "minlength",
+      "pattern",
+      "placeholder",
+      "readonly",
+      "required",
+      "size"
+    ],
+    "date": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "month": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "week": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "time": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "datetime-local": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "number": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "placeholder",
+      "readonly",
+      "required",
+      "step"
+    ],
+    "range": [
+      "autocapitalize",
+      "autocomplete",
+      "list",
+      "max",
+      "min",
+      "step"
+    ],
+    "color": [
+      "alpha",
+      "autocapitalize",
+      "autocomplete",
+      "colorspace",
+      "list"
+    ],
+    "checkbox": [
+      "checked",
+      "required",
+      "switch"
+    ],
+    "radio": [
+      "checked",
+      "required"
+    ],
+    "file": [
+      "accept",
+      "capture",
+      "multiple",
+      "required"
+    ],
+    "submit": [
+      "formaction",
+      "formenctype",
+      "formmethod",
+      "formnovalidate",
+      "formtarget"
+    ],
+    "image": [
+      "alt",
+      "formaction",
+      "formenctype",
+      "formmethod",
+      "formnovalidate",
+      "formtarget",
+      "height",
+      "src",
+      "width"
+    ],
+    "reset": [],
+    "button": [
+      "popovertarget",
+      "popovertargetaction"
+    ]
+  },
+  "commonAttributes": [
+    "id",
+    "name",
+    "value",
+    "disabled",
+    "form",
+    "class",
+    "title",
+    "tabindex"
+  ],
+  "scenarios": [
+    "employee-onboarding",
+    "garment-product",
+    "sports-registration"
+  ]
+}

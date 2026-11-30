@@ -1,0 +1,11 @@
+{
+  "templateKey": "buildFormFieldNative_checkbox",
+  "columnName": "sample_checkbox",
+  "label": "Checkbox",
+  "type": "checkbox",
+  "name": "sample_checkbox",
+  "value": "yes",
+  "checked": true,
+  "required": true,
+  "switch": true
+}

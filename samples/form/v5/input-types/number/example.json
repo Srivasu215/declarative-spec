@@ -1,0 +1,16 @@
+{
+  "templateKey": "buildFormFieldNative_number",
+  "columnName": "sample_number",
+  "label": "Number",
+  "type": "number",
+  "name": "sample_number",
+  "value": "12.50",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "list": "quantity-options",
+  "min": 0,
+  "max": 9999.99,
+  "placeholder": "Enter amount",
+  "required": true,
+  "step": "0.01"
+}

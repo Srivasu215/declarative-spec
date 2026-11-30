@@ -1,0 +1,13 @@
+{
+  "templateKey": "buildFormFieldNative_submit",
+  "columnName": "sample_submit",
+  "label": "Submit",
+  "type": "submit",
+  "name": "sample_submit",
+  "value": "Save product",
+  "formaction": "/products",
+  "formenctype": "application/x-www-form-urlencoded",
+  "formmethod": "post",
+  "formnovalidate": false,
+  "formtarget": "_self"
+}

@@ -1,0 +1,11 @@
+{
+  "templateKey": "buildFormFieldNative_file",
+  "columnName": "sample_file",
+  "label": "File",
+  "type": "file",
+  "name": "sample_file",
+  "accept": "image/png,image/jpeg,.pdf",
+  "capture": "environment",
+  "multiple": true,
+  "required": true
+}

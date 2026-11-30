@@ -1,0 +1,14 @@
+{
+  "templateKey": "buildFormFieldNative_month",
+  "columnName": "sample_month",
+  "label": "Month",
+  "type": "month",
+  "name": "sample_month",
+  "value": "2026-12",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "list": "month-options",
+  "min": "2026-01",
+  "max": "2027-12",
+  "step": 1
+}

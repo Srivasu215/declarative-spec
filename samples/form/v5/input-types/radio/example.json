@@ -1,0 +1,10 @@
+{
+  "templateKey": "buildFormFieldNative_radio",
+  "columnName": "sample_radio",
+  "label": "Radio",
+  "type": "radio",
+  "name": "sample_radio",
+  "value": "express",
+  "checked": true,
+  "required": true
+}

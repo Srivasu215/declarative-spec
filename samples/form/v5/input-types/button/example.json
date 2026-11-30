@@ -1,0 +1,10 @@
+{
+  "templateKey": "buildFormFieldNative_button",
+  "columnName": "sample_button",
+  "label": "Button",
+  "type": "button",
+  "name": "sample_button",
+  "value": "Preview product",
+  "popovertarget": "sample-popover",
+  "popovertargetaction": "toggle"
+}

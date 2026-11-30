@@ -1,0 +1,18 @@
+{
+  "templateKey": "buildFormFieldNative_email",
+  "columnName": "sample_email",
+  "label": "Email",
+  "type": "email",
+  "name": "sample_email",
+  "value": "designer@example.com",
+  "autocomplete": "email",
+  "dirname": "emailDirection",
+  "list": "email-suggestions",
+  "maxlength": 254,
+  "minlength": 6,
+  "multiple": false,
+  "pattern": "[^ @]+@[^ @]+\\.[^ @]+",
+  "placeholder": "name@example.com",
+  "required": true,
+  "size": 32
+}

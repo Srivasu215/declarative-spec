@@ -1,0 +1,17 @@
+{
+  "templateKey": "buildFormFieldNative_search",
+  "columnName": "sample_search",
+  "label": "Search",
+  "type": "search",
+  "name": "sample_search",
+  "value": "cotton shirts",
+  "autocapitalize": "off",
+  "autocomplete": "off",
+  "dirname": "searchDirection",
+  "list": "catalog-search",
+  "maxlength": 100,
+  "minlength": 2,
+  "pattern": "[A-Za-z0-9 ]+",
+  "placeholder": "Search the catalog",
+  "size": 30
+}

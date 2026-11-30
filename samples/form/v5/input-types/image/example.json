@@ -1,0 +1,16 @@
+{
+  "templateKey": "buildFormFieldNative_image",
+  "columnName": "sample_image",
+  "label": "Image",
+  "type": "image",
+  "name": "sample_image",
+  "alt": "Submit product",
+  "src": "https://placehold.co/120x44?text=Save",
+  "width": 120,
+  "height": 44,
+  "formaction": "/products",
+  "formenctype": "application/x-www-form-urlencoded",
+  "formmethod": "post",
+  "formnovalidate": false,
+  "formtarget": "_self"
+}

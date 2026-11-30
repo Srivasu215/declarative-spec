@@ -1,0 +1,16 @@
+[
+  {
+    "variation": "required",
+    "attributes": {
+      "required": true
+    },
+    "note": "A required month field."
+  },
+  {
+    "variation": "readonly",
+    "attributes": {
+      "readonly": true
+    },
+    "note": "A read-only month field."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "templateKey": "buildFormFieldNative_url",
+  "columnName": "sample_url",
+  "label": "Url",
+  "type": "url",
+  "name": "sample_url",
+  "value": "https://keshavsoft.com",
+  "autocomplete": "url",
+  "dirname": "siteDirection",
+  "list": "website-options",
+  "maxlength": 2048,
+  "minlength": 8,
+  "pattern": "https://.*",
+  "placeholder": "https://example.com",
+  "size": 36
+}

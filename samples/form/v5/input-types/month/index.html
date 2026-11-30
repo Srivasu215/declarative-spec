@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Month — declarative-spec V5</title><style>body{font:16px/1.55 system-ui,sans-serif;background:#f3f6fb;color:#182337;margin:0}main{max-width:900px;margin:36px auto;background:white;padding:30px;border-radius:18px;box-shadow:0 12px 38px #17233a12}label{display:block;font-weight:650;margin:14px 0 6px}input{font:inherit;padding:9px;border:1px solid #aab5c5;border-radius:7px;max-width:100%}pre{background:#111c2d;color:#e9f0fa;padding:18px;border-radius:10px;overflow:auto}a{color:#2459a6}</style></head><body><main><p><a href="../../index.html">← All 22 input types</a></p><h1>Month</h1><p>Template key: <code>buildFormFieldNative_month</code></p><h2>Native HTML preview</h2><form onsubmit="event.preventDefault();alert('Demo only — no data submitted')"><label for="sample_month">Month</label><input value="2026-12" autocapitalize="off" autocomplete="off" list="month-options" min="2026-01" max="2027-12" step="1" id="sample_month" name="sample_month" type="month"><p><button type="submit">Test native behavior</button></p><datalist id="month-options"><option value="Suggested value"></datalist></form><h2>External column object</h2><pre>{
+  &quot;templateKey&quot;: &quot;buildFormFieldNative_month&quot;,
+  &quot;columnName&quot;: &quot;sample_month&quot;,
+  &quot;label&quot;: &quot;Month&quot;,
+  &quot;type&quot;: &quot;month&quot;,
+  &quot;name&quot;: &quot;sample_month&quot;,
+  &quot;value&quot;: &quot;2026-12&quot;,
+  &quot;autocapitalize&quot;: &quot;off&quot;,
+  &quot;autocomplete&quot;: &quot;off&quot;,
+  &quot;list&quot;: &quot;month-options&quot;,
+  &quot;min&quot;: &quot;2026-01&quot;,
+  &quot;max&quot;: &quot;2027-12&quot;,
+  &quot;step&quot;: 1
+}</pre><h2>Additional attribute variations</h2><p>These are separate configurations so mutually exclusive or semantically conflicting states are not combined in one control.</p><pre>[
+  {
+    &quot;variation&quot;: &quot;required&quot;,
+    &quot;attributes&quot;: {
+      &quot;required&quot;: true
+    },
+    &quot;note&quot;: &quot;A required month field.&quot;
+  },
+  {
+    &quot;variation&quot;: &quot;readonly&quot;,
+    &quot;attributes&quot;: {
+      &quot;readonly&quot;: true
+    },
+    &quot;note&quot;: &quot;A read-only month field.&quot;
+  }
+]</pre><p><a href="attribute-variations.json">Raw attribute variations JSON</a></p><h2>Template from V5 spec</h2><pre>{
+  &quot;tagName&quot;: &quot;div&quot;,
+  &quot;attributes&quot;: {
+    &quot;class&quot;: &quot;mb-3&quot;
+  },
+  &quot;children&quot;: [
+    {
+      &quot;tagName&quot;: &quot;label&quot;,
+      &quot;textContent&quot;: &quot;${label}&quot;,
+      &quot;attributes&quot;: {
+        &quot;for&quot;: &quot;${columnName}&quot;,
+        &quot;class&quot;: &quot;form-label fw-semibold&quot;
+      }
+    },
+    {
+      &quot;tagName&quot;: &quot;input&quot;,
+      &quot;attributes&quot;: {
+        &quot;type&quot;: &quot;${type}&quot;,
+        &quot;id&quot;: &quot;${columnName}&quot;,
+        &quot;name&quot;: &quot;${name}&quot;,
+        &quot;class&quot;: &quot;form-control&quot;,
+        &quot;autocapitalize&quot;: &quot;${autocapitalize}&quot;,
+        &quot;autocomplete&quot;: &quot;${autocomplete}&quot;,
+        &quot;list&quot;: &quot;${list}&quot;,
+        &quot;max&quot;: &quot;${max}&quot;,
+        &quot;min&quot;: &quot;${min}&quot;,
+        &quot;readonly&quot;: &quot;${readonly}&quot;,
+        &quot;required&quot;: &quot;${required}&quot;,
+        &quot;step&quot;: &quot;${step}&quot;,
+        &quot;value&quot;: &quot;${value}&quot;,
+        &quot;disabled&quot;: &quot;${disabled}&quot;,
+        &quot;form&quot;: &quot;${form}&quot;,
+        &quot;title&quot;: &quot;${title}&quot;,
+        &quot;tabindex&quot;: &quot;${tabindex}&quot;,
+        &quot;autofocus&quot;: &quot;${autofocus}&quot;
+      }
+    }
+  ]
+}</pre><p><a href="example.json">Raw example JSON</a> · <a href="../../../../../src/v5/spec.json">V5 spec.json</a></p></main></body></html>
