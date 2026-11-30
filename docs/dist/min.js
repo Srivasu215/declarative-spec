@@ -1,4 +1,9 @@
 var e = {
+	buildHeader: {
+		tagName: "th",
+		textContent: "${columnName}",
+		attributes: { class: "py-3 px-3 fw-semibold text-uppercase small" }
+	},
 	tableSearchBar: {
 		tagName: "div",
 		attributes: { class: "row mb-3 align-items-center" },
@@ -63,10 +68,32 @@ var e = {
 		tagName: "col",
 		attributes: { width: "${width}" }
 	},
-	buildHeader: {
+	tableHeaderClickable: {
 		tagName: "th",
-		textContent: "${columnName}",
-		attributes: { class: "py-3 px-3 fw-semibold text-uppercase small" }
+		attributes: {
+			class: "py-3 px-3 fw-semibold text-uppercase small user-select-none",
+			role: "button",
+			tabindex: "0",
+			style: "cursor: pointer;",
+			"data-column": "${columnName}",
+			"data-sort-order": "none",
+			"data-role": "sortable-header"
+		},
+		children: [{
+			tagName: "span",
+			attributes: { class: "d-inline-flex align-items-center gap-2" },
+			children: [{
+				tagName: "span",
+				textContent: "${columnName}"
+			}, {
+				tagName: "span",
+				textContent: "⇅",
+				attributes: {
+					class: "small opacity-75",
+					"data-role": "sort-indicator"
+				}
+			}]
+		}]
 	},
 	buildFooter: {
 		tagName: "td",
@@ -1326,10 +1353,247 @@ var e = {
 				]
 			}]
 		}]
+	},
+	tabsSimple: {
+		tagName: "div",
+		attributes: {
+			class: "ks-tabs",
+			"data-role": "tabs-root"
+		},
+		children: [{
+			tagName: "ul",
+			attributes: {
+				class: "nav nav-tabs",
+				role: "tablist",
+				"data-role": "tabs-nav"
+			},
+			children: []
+		}, {
+			tagName: "div",
+			attributes: {
+				class: "tab-content border border-top-0 rounded-bottom p-3",
+				"data-role": "tabs-content"
+			},
+			children: []
+		}]
+	},
+	buildTabItem: {
+		tagName: "li",
+		attributes: {
+			class: "nav-item",
+			role: "presentation"
+		},
+		children: [{
+			tagName: "button",
+			attributes: {
+				class: "nav-link ${activeClass}",
+				id: "tab-${id}",
+				type: "button",
+				role: "tab",
+				"data-bs-toggle": "tab",
+				"data-bs-target": "#pane-${id}",
+				"aria-controls": "pane-${id}",
+				"aria-selected": "${ariaSelected}"
+			},
+			textContent: "${label}"
+		}]
+	},
+	buildTabPane: {
+		tagName: "div",
+		attributes: {
+			class: "tab-pane fade ${paneActiveClass}",
+			id: "pane-${id}",
+			role: "tabpanel",
+			"aria-labelledby": "tab-${id}",
+			tabindex: "0"
+		},
+		textContent: "${content}"
+	},
+	descriptionListSimple: {
+		tagName: "dl",
+		attributes: {
+			class: "row g-2",
+			"data-role": "description-list"
+		},
+		children: []
+	},
+	buildDescriptionItem: {
+		tagName: "div",
+		attributes: { class: "row border-bottom py-2" },
+		children: [{
+			tagName: "dt",
+			attributes: { class: "col-sm-4 fw-semibold" },
+			textContent: "${label}"
+		}, {
+			tagName: "dd",
+			attributes: { class: "col-sm-8 mb-0" },
+			textContent: "${value}"
+		}]
+	},
+	listDetailSimple: {
+		tagName: "div",
+		attributes: {
+			class: "row g-3",
+			"data-role": "list-detail-root"
+		},
+		children: [{
+			tagName: "div",
+			attributes: {
+				class: "col-md-4",
+				"data-role": "list-detail-list"
+			},
+			children: []
+		}, {
+			tagName: "div",
+			attributes: {
+				class: "col-md-8 border rounded p-3",
+				"data-role": "list-detail-content"
+			},
+			textContent: "Select an item to view its details."
+		}]
+	},
+	buildListDetailItem: {
+		tagName: "button",
+		attributes: {
+			type: "button",
+			class: "list-group-item list-group-item-action",
+			"data-item-id": "${id}"
+		},
+		textContent: "${label}"
+	},
+	badgesSimple: {
+		tagName: "div",
+		attributes: {
+			class: "d-flex flex-wrap gap-2",
+			"data-role": "badges-root"
+		},
+		children: []
+	},
+	buildBadge: {
+		tagName: "span",
+		attributes: { class: "badge rounded-pill text-bg-${variant}" },
+		textContent: "${label}"
+	},
+	carouselSimple: {
+		tagName: "div",
+		attributes: {
+			id: "${id}",
+			class: "carousel slide",
+			"data-bs-ride": "carousel",
+			"data-role": "carousel-root"
+		},
+		children: [{
+			tagName: "div",
+			attributes: {
+				class: "carousel-inner",
+				"data-role": "carousel-inner"
+			},
+			children: []
+		}]
+	},
+	buildCarouselItem: {
+		tagName: "div",
+		attributes: { class: "carousel-item ${activeClass}" },
+		children: [{
+			tagName: "div",
+			attributes: { class: "p-5 text-center bg-light rounded" },
+			children: [{
+				tagName: "h5",
+				textContent: "${title}"
+			}, {
+				tagName: "p",
+				textContent: "${content}"
+			}]
+		}]
+	},
+	progressSimple: {
+		tagName: "div",
+		attributes: {
+			class: "progress",
+			role: "progressbar",
+			"aria-valuenow": "${value}",
+			"aria-valuemin": "${min}",
+			"aria-valuemax": "${max}"
+		},
+		children: [{
+			tagName: "div",
+			attributes: {
+				class: "progress-bar",
+				style: "width: ${percent}%"
+			},
+			textContent: "${label}"
+		}]
+	},
+	dialogSimple: {
+		tagName: "dialog",
+		attributes: {
+			class: "ks-dialog",
+			"data-role": "dialog"
+		},
+		children: [
+			{
+				tagName: "h2",
+				textContent: "${title}"
+			},
+			{
+				tagName: "p",
+				textContent: "${content}"
+			},
+			{
+				tagName: "button",
+				attributes: {
+					type: "button",
+					"data-role": "dialog-close"
+				},
+				textContent: "Close"
+			}
+		]
+	},
+	disclosureSimple: {
+		tagName: "div",
+		attributes: {
+			class: "vstack gap-2",
+			"data-role": "disclosure-root"
+		},
+		children: []
+	},
+	buildDisclosureItem: {
+		tagName: "details",
+		attributes: { class: "border rounded p-3" },
+		children: [{
+			tagName: "summary",
+			attributes: { class: "fw-semibold" },
+			textContent: "${title}"
+		}, {
+			tagName: "div",
+			attributes: { class: "pt-2" },
+			textContent: "${content}"
+		}]
+	},
+	breadcrumbSimple: {
+		tagName: "nav",
+		attributes: { "aria-label": "breadcrumb" },
+		children: [{
+			tagName: "ol",
+			attributes: {
+				class: "breadcrumb",
+				"data-role": "breadcrumb-items"
+			},
+			children: []
+		}]
+	},
+	buildBreadcrumbItem: {
+		tagName: "li",
+		attributes: { class: "breadcrumb-item ${activeClass}" },
+		children: [{
+			tagName: "a",
+			attributes: { href: "${href}" },
+			textContent: "${label}"
+		}]
 	}
 }, t = {
 	name: "declarative-spec",
-	version: "1.2.1"
+	version: "1.5.0"
 }, n = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: t,
