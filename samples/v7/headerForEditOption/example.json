@@ -1,0 +1,9 @@
+{
+  "headerForEditOption": {
+    "tagName": "th",
+    "textContent": "edit",
+    "attributes": {
+      "class": "py-3 px-3 fw-semibold text-uppercase small"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Declarative Spec V7 — Sample Catalogue</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>body{background:#f6f8fa}.catalogue{max-width:1200px}code{white-space:normal;word-break:break-word}</style>
+</head>
+<body>
+<header class="navbar navbar-dark bg-dark"><div class="container catalogue"><a class="navbar-brand" href="../../">Declarative Spec <span class="badge text-bg-primary">V7</span></a><span class="navbar-text">Specification usage tests</span></div></header>
+<main class="container catalogue py-4">
+  <h1 class="h2">V7 sample catalogue</h1>
+  <p class="text-secondary">One isolated folder per top-level entry in <code>src/v7/spec.json</code>. Each sample loads its own <code>example.json</code> and renders the declared structure in the browser.</p>
+  <div class="row g-3 mb-4">
+    <div class="col-sm-4"><div class="card"><div class="card-body"><div class="h3 mb-0">91</div><div class="text-secondary">Specification entries</div></div></div></div>
+    <div class="col-sm-4"><div class="card"><div class="card-body"><div class="h3 mb-0">30</div><div class="text-secondary">Distinct HTML tag names</div></div></div></div>
+    <div class="col-sm-4"><div class="card"><div class="card-body"><div class="h3 mb-0">91</div><div class="text-secondary">Isolated sample folders</div></div></div></div>
+  </div>
+  <div class="alert alert-info">Run from an HTTP server. These pages use <code>fetch()</code>; opening them directly with <code>file://</code> will not load the JSON.</div>
+  <div class="table-responsive card">
+    <table class="table table-striped table-hover align-middle mb-0">
+      <thead class="table-dark"><tr><th>Spec entry</th><th>HTML tags represented</th><th>Input</th></tr></thead>
+      <tbody><tr><td><a href="./buildHeader/">buildHeader</a></td><td><code>th</code></td><td><a href="./buildHeader/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableSearchBar/">tableSearchBar</a></td><td><code>div, h6, i, input, span</code></td><td><a href="./tableSearchBar/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildBodyTr/">buildBodyTr</a></td><td><code>tr</code></td><td><a href="./buildBodyTr/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildColGroup/">buildColGroup</a></td><td><code>col</code></td><td><a href="./buildColGroup/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableHeaderClickable/">tableHeaderClickable</a></td><td><code>span, th</code></td><td><a href="./tableHeaderClickable/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFooter/">buildFooter</a></td><td><code>input, td</code></td><td><a href="./buildFooter/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildBodyCell/">buildBodyCell</a></td><td><code>td</code></td><td><a href="./buildBodyCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./button/">button</a></td><td><code>button</code></td><td><a href="./button/example.json">JSON</a></td></tr>
+<tr><td><a href="./buttonCell/">buttonCell</a></td><td><code>button, td</code></td><td><a href="./buttonCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./optionsButtonCell/">optionsButtonCell</a></td><td><code>button, td</code></td><td><a href="./optionsButtonCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildOption/">buildOption</a></td><td><code>option</code></td><td><a href="./buildOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildSelect/">buildSelect</a></td><td><code>select</code></td><td><a href="./buildSelect/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildDataList/">buildDataList</a></td><td><code>datalist</code></td><td><a href="./buildDataList/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormField/">buildFormField</a></td><td><code>div, input, label</code></td><td><a href="./buildFormField/example.json">JSON</a></td></tr>
+<tr><td><a href="./emptyCell/">emptyCell</a></td><td><code>td</code></td><td><a href="./emptyCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./headerSerialCell/">headerSerialCell</a></td><td><code>th</code></td><td><a href="./headerSerialCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./colGroupForSerial/">colGroupForSerial</a></td><td><code>col</code></td><td><a href="./colGroupForSerial/example.json">JSON</a></td></tr>
+<tr><td><a href="./colGroupForOption/">colGroupForOption</a></td><td><code>col</code></td><td><a href="./colGroupForOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./headerForOption/">headerForOption</a></td><td><code>th</code></td><td><a href="./headerForOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./tdWithButtonSaveWarning/">tdWithButtonSaveWarning</a></td><td><code>button, td</code></td><td><a href="./tdWithButtonSaveWarning/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableSearch/">tableSearch</a></td><td><code>div, i, input, span</code></td><td><a href="./tableSearch/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableWithSearch/">tableWithSearch</a></td><td><code>colgroup, div, table, tbody, thead, tr</code></td><td><a href="./tableWithSearch/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableSimple/">tableSimple</a></td><td><code>colgroup, div, table, tbody, thead, tr</code></td><td><a href="./tableSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableWithFooter/">tableWithFooter</a></td><td><code>colgroup, div, table, tbody, tfoot, thead, tr</code></td><td><a href="./tableWithFooter/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableBodyOnly/">tableBodyOnly</a></td><td><code>table, tbody</code></td><td><a href="./tableBodyOnly/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableBodyOnly1/">tableBodyOnly1</a></td><td><code>tbody</code></td><td><a href="./tableBodyOnly1/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableFooterOnly/">tableFooterOnly</a></td><td><code>tfoot, tr</code></td><td><a href="./tableFooterOnly/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableHeaderOnly/">tableHeaderOnly</a></td><td><code>colgroup, div, table, thead, tr</code></td><td><a href="./tableHeaderOnly/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableHeaderOnly1/">tableHeaderOnly1</a></td><td><code>colgroup, table, tbody, thead, tr</code></td><td><a href="./tableHeaderOnly1/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableHeaderAndFooter/">tableHeaderAndFooter</a></td><td><code>colgroup, div, table, tbody, tfoot, thead, tr</code></td><td><a href="./tableHeaderAndFooter/example.json">JSON</a></td></tr>
+<tr><td><a href="./selectBase/">selectBase</a></td><td><code>div</code></td><td><a href="./selectBase/example.json">JSON</a></td></tr>
+<tr><td><a href="./dataListBase/">dataListBase</a></td><td><code>div</code></td><td><a href="./dataListBase/example.json">JSON</a></td></tr>
+<tr><td><a href="./dataListSimple/">dataListSimple</a></td><td><code>div</code></td><td><a href="./dataListSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./selectOptionsOnlyBase/">selectOptionsOnlyBase</a></td><td><code>Array / composition</code></td><td><a href="./selectOptionsOnlyBase/example.json">JSON</a></td></tr>
+<tr><td><a href="./searchInputBase/">searchInputBase</a></td><td><code>div, input, label</code></td><td><a href="./searchInputBase/example.json">JSON</a></td></tr>
+<tr><td><a href="./formBase/">formBase</a></td><td><code>button, div, form, h2</code></td><td><a href="./formBase/example.json">JSON</a></td></tr>
+<tr><td><a href="./formSimple/">formSimple</a></td><td><code>button, div, form, h2</code></td><td><a href="./formSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./searchToolbar/">searchToolbar</a></td><td><code>div</code></td><td><a href="./searchToolbar/example.json">JSON</a></td></tr>
+<tr><td><a href="./searchLabel/">searchLabel</a></td><td><code>h6</code></td><td><a href="./searchLabel/example.json">JSON</a></td></tr>
+<tr><td><a href="./searchHelper/">searchHelper</a></td><td><code>span</code></td><td><a href="./searchHelper/example.json">JSON</a></td></tr>
+<tr><td><a href="./searchInput/">searchInput</a></td><td><code>div, i, input, span</code></td><td><a href="./searchInput/example.json">JSON</a></td></tr>
+<tr><td><a href="./optionsEditButtonCell/">optionsEditButtonCell</a></td><td><code>button, td</code></td><td><a href="./optionsEditButtonCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./optionsDeleteButtonCell/">optionsDeleteButtonCell</a></td><td><code>button, td</code></td><td><a href="./optionsDeleteButtonCell/example.json">JSON</a></td></tr>
+<tr><td><a href="./headerForEditOption/">headerForEditOption</a></td><td><code>th</code></td><td><a href="./headerForEditOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./headerForDeleteOption/">headerForDeleteOption</a></td><td><code>th</code></td><td><a href="./headerForDeleteOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./colGroupForEditOption/">colGroupForEditOption</a></td><td><code>col</code></td><td><a href="./colGroupForEditOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./colGroupForDeleteOption/">colGroupForDeleteOption</a></td><td><code>col</code></td><td><a href="./colGroupForDeleteOption/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableWithFooterParent/">tableWithFooterParent</a></td><td><code>colgroup, div, table, tbody, tfoot, thead, tr</code></td><td><a href="./tableWithFooterParent/example.json">JSON</a></td></tr>
+<tr><td><a href="./tableWithSearchAndFooter/">tableWithSearchAndFooter</a></td><td><code>colgroup, div, table, tbody, tfoot, thead, tr</code></td><td><a href="./tableWithSearchAndFooter/example.json">JSON</a></td></tr>
+<tr><td><a href="./accordionSimple/">accordionSimple</a></td><td><code>div</code></td><td><a href="./accordionSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./accordionFlush/">accordionFlush</a></td><td><code>div</code></td><td><a href="./accordionFlush/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildAccordionItem/">buildAccordionItem</a></td><td><code>button, div, h2</code></td><td><a href="./buildAccordionItem/example.json">JSON</a></td></tr>
+<tr><td><a href="./cardSimple/">cardSimple</a></td><td><code>div</code></td><td><a href="./cardSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./cardWithHeader/">cardWithHeader</a></td><td><code>div</code></td><td><a href="./cardWithHeader/example.json">JSON</a></td></tr>
+<tr><td><a href="./cardWithFooter/">cardWithFooter</a></td><td><code>div</code></td><td><a href="./cardWithFooter/example.json">JSON</a></td></tr>
+<tr><td><a href="./cardImageTop/">cardImageTop</a></td><td><code>div, img</code></td><td><a href="./cardImageTop/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildCardBodyTemplate/">buildCardBodyTemplate</a></td><td><code>div, h5, p</code></td><td><a href="./buildCardBodyTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildCardHeaderTemplate/">buildCardHeaderTemplate</a></td><td><code>span</code></td><td><a href="./buildCardHeaderTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildCardFooterTemplate/">buildCardFooterTemplate</a></td><td><code>small</code></td><td><a href="./buildCardFooterTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./listSimple/">listSimple</a></td><td><code>ul</code></td><td><a href="./listSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./listGroup/">listGroup</a></td><td><code>ul</code></td><td><a href="./listGroup/example.json">JSON</a></td></tr>
+<tr><td><a href="./listOrdered/">listOrdered</a></td><td><code>ol</code></td><td><a href="./listOrdered/example.json">JSON</a></td></tr>
+<tr><td><a href="./menuSimple/">menuSimple</a></td><td><code>ul</code></td><td><a href="./menuSimple/example.json">JSON</a></td></tr>
+<tr><td><a href="./menuCardsBase/">menuCardsBase</a></td><td><code>div</code></td><td><a href="./menuCardsBase/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildListItemTemplate/">buildListItemTemplate</a></td><td><code>li</code></td><td><a href="./buildListItemTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildListGroupItemTemplate/">buildListGroupItemTemplate</a></td><td><code>li, span</code></td><td><a href="./buildListGroupItemTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildMenuItemTemplate/">buildMenuItemTemplate</a></td><td><code>a, li</code></td><td><a href="./buildMenuItemTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildMenuCardItemTemplate/">buildMenuCardItemTemplate</a></td><td><code>a, div, h5, p</code></td><td><a href="./buildMenuCardItemTemplate/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_hidden/">buildFormFieldNative_hidden</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_hidden/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_text/">buildFormFieldNative_text</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_text/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_search/">buildFormFieldNative_search</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_search/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_tel/">buildFormFieldNative_tel</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_tel/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_url/">buildFormFieldNative_url</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_url/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_email/">buildFormFieldNative_email</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_email/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_password/">buildFormFieldNative_password</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_password/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_date/">buildFormFieldNative_date</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_date/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_month/">buildFormFieldNative_month</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_month/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_week/">buildFormFieldNative_week</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_week/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_time/">buildFormFieldNative_time</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_time/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_datetime_local/">buildFormFieldNative_datetime_local</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_datetime_local/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_number/">buildFormFieldNative_number</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_number/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_range/">buildFormFieldNative_range</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_range/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_color/">buildFormFieldNative_color</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_color/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_checkbox/">buildFormFieldNative_checkbox</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_checkbox/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_radio/">buildFormFieldNative_radio</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_radio/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_file/">buildFormFieldNative_file</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_file/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_submit/">buildFormFieldNative_submit</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_submit/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_image/">buildFormFieldNative_image</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_image/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_reset/">buildFormFieldNative_reset</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_reset/example.json">JSON</a></td></tr>
+<tr><td><a href="./buildFormFieldNative_button/">buildFormFieldNative_button</a></td><td><code>div, input, label</code></td><td><a href="./buildFormFieldNative_button/example.json">JSON</a></td></tr>
+<tr><td><a href="./bootstrapHeader/">bootstrapHeader</a></td><td><code>a, div, header, i, li, ul</code></td><td><a href="./bootstrapHeader/example.json">JSON</a></td></tr></tbody>
+    </table>
+  </div>
+  <p class="text-secondary small mt-3">Bootstrap 5.3.3 and Bootstrap Icons 1.11.3 are loaded from jsDelivr by the samples.</p>
+</main>
+</body>
+</html>

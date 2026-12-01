@@ -1,0 +1,11 @@
+{
+  "accordionFlush": {
+    "tagName": "div",
+    "attributes": {
+      "class": "accordion accordion-flush shadow-sm rounded-3 border",
+      "id": "accordion-parent-id",
+      "data-role": "accordion-parent"
+    },
+    "children": []
+  }
+}

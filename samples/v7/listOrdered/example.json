@@ -1,0 +1,11 @@
+{
+  "listOrdered": {
+    "tagName": "ol",
+    "attributes": {
+      "class": "list-group list-group-numbered shadow-sm",
+      "id": "list-ordered-parent-id",
+      "data-role": "list-group-parent"
+    },
+    "children": []
+  }
+}

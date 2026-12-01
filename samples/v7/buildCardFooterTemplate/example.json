@@ -1,0 +1,9 @@
+{
+  "buildCardFooterTemplate": {
+    "tagName": "small",
+    "attributes": {
+      "class": "text-muted"
+    },
+    "textContent": "${footerText}"
+  }
+}

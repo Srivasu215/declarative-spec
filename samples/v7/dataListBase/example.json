@@ -1,0 +1,10 @@
+{
+  "dataListBase": {
+    "tagName": "div",
+    "attributes": {
+      "data-role": "datalist-container",
+      "id": "data-list-base-id"
+    },
+    "children": []
+  }
+}

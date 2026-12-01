@@ -1,0 +1,9 @@
+{
+  "buildBodyTr": {
+    "tagName": "tr",
+    "attributes": {
+      "class": "align-middle"
+    },
+    "children": []
+  }
+}

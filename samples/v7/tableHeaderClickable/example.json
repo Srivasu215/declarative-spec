@@ -1,0 +1,36 @@
+{
+  "tableHeaderClickable": {
+    "tagName": "th",
+    "attributes": {
+      "class": "py-3 px-3 fw-semibold text-uppercase small user-select-none",
+      "role": "button",
+      "tabindex": "0",
+      "style": "cursor: pointer;",
+      "data-column": "${columnName}",
+      "data-sort-order": "none",
+      "data-role": "sortable-header"
+    },
+    "children": [
+      {
+        "tagName": "span",
+        "attributes": {
+          "class": "d-inline-flex align-items-center gap-2"
+        },
+        "children": [
+          {
+            "tagName": "span",
+            "textContent": "${columnName}"
+          },
+          {
+            "tagName": "span",
+            "textContent": "⇅",
+            "attributes": {
+              "class": "small opacity-75",
+              "data-role": "sort-indicator"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

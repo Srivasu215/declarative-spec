@@ -1,0 +1,9 @@
+{
+  "buildCardHeaderTemplate": {
+    "tagName": "span",
+    "attributes": {
+      "class": "card-header-title text-dark"
+    },
+    "textContent": "${headerTitle}"
+  }
+}

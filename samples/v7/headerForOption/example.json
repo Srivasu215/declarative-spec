@@ -1,0 +1,9 @@
+{
+  "headerForOption": {
+    "tagName": "th",
+    "textContent": "options",
+    "attributes": {
+      "class": "py-3 px-3 fw-semibold text-uppercase small"
+    }
+  }
+}

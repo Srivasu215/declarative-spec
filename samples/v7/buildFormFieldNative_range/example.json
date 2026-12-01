@@ -1,0 +1,39 @@
+{
+  "buildFormFieldNative_range": {
+    "tagName": "div",
+    "attributes": {
+      "class": "mb-3"
+    },
+    "children": [
+      {
+        "tagName": "label",
+        "textContent": "${label}",
+        "attributes": {
+          "for": "${columnName}",
+          "class": "form-label fw-semibold"
+        }
+      },
+      {
+        "tagName": "input",
+        "attributes": {
+          "type": "${type}",
+          "id": "${columnName}",
+          "name": "${name}",
+          "class": "form-control",
+          "autocapitalize": "${autocapitalize}",
+          "autocomplete": "${autocomplete}",
+          "list": "${list}",
+          "max": "${max}",
+          "min": "${min}",
+          "step": "${step}",
+          "value": "${value}",
+          "disabled": "${disabled}",
+          "form": "${form}",
+          "title": "${title}",
+          "tabindex": "${tabindex}",
+          "autofocus": "${autofocus}"
+        }
+      }
+    ]
+  }
+}

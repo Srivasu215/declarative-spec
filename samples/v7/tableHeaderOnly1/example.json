@@ -1,0 +1,45 @@
+{
+  "tableHeaderOnly1": {
+    "tagName": "table",
+    "attributes": {
+      "class": "table table-hover table-striped align-middle border mb-0",
+      "id": "table-header-only-id"
+    },
+    "children": [
+      {
+        "tagName": "colgroup",
+        "attributes": {
+          "data-role": "table-colgroup",
+          "id": "table-header-only-colgroup-id"
+        },
+        "children": []
+      },
+      {
+        "tagName": "thead",
+        "attributes": {
+          "class": "table-dark",
+          "data-role": "table-header",
+          "id": "table-header-only-header-id"
+        },
+        "children": [
+          {
+            "tagName": "tr",
+            "attributes": {
+              "data-role": "table-header-row",
+              "id": "table-header-only-header-row-id"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tagName": "tbody",
+        "attributes": {
+          "data-role": "table-body",
+          "id": "table-header-only-body-id"
+        },
+        "children": []
+      }
+    ]
+  }
+}

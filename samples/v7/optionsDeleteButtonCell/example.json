@@ -1,0 +1,17 @@
+{
+  "optionsDeleteButtonCell": {
+    "tagName": "td",
+    "attributes": {
+      "class": "py-2 px-3 text-center"
+    },
+    "children": [
+      {
+        "tagName": "button",
+        "textContent": "delete",
+        "attributes": {
+          "class": "btn btn-danger btn-sm ks-btn-delete"
+        }
+      }
+    ]
+  }
+}

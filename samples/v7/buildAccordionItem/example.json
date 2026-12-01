@@ -1,0 +1,51 @@
+{
+  "buildAccordionItem": {
+    "tagName": "div",
+    "attributes": {
+      "class": "accordion-item",
+      "data-role": "accordion-item"
+    },
+    "children": [
+      {
+        "tagName": "h2",
+        "attributes": {
+          "class": "accordion-header",
+          "id": "heading-${id}"
+        },
+        "children": [
+          {
+            "tagName": "button",
+            "attributes": {
+              "class": "accordion-button collapsed",
+              "type": "button",
+              "data-bs-toggle": "collapse",
+              "data-bs-target": "#collapse-${id}",
+              "aria-expanded": "false",
+              "aria-controls": "collapse-${id}"
+            },
+            "textContent": "${title}"
+          }
+        ]
+      },
+      {
+        "tagName": "div",
+        "attributes": {
+          "id": "collapse-${id}",
+          "class": "accordion-collapse collapse",
+          "aria-labelledby": "heading-${id}",
+          "data-bs-parent": "#accordion-parent-id",
+          "data-role": "accordion-collapse"
+        },
+        "children": [
+          {
+            "tagName": "div",
+            "attributes": {
+              "class": "accordion-body text-secondary"
+            },
+            "textContent": "${content}"
+          }
+        ]
+      }
+    ]
+  }
+}

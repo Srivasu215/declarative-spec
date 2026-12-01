@@ -1,0 +1,11 @@
+{
+  "listGroup": {
+    "tagName": "ul",
+    "attributes": {
+      "class": "list-group shadow-sm",
+      "id": "list-group-parent-id",
+      "data-role": "list-group-parent"
+    },
+    "children": []
+  }
+}

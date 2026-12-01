@@ -1,0 +1,10 @@
+{
+  "selectBase": {
+    "tagName": "div",
+    "attributes": {
+      "data-role": "select-container",
+      "id": "select-base-id"
+    },
+    "children": []
+  }
+}

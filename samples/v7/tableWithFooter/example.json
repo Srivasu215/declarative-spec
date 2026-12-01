@@ -1,0 +1,71 @@
+{
+  "tableWithFooter": {
+    "tagName": "div",
+    "attributes": {
+      "data-role": "table-parent",
+      "id": "table-parent-id"
+    },
+    "children": [
+      {
+        "tagName": "table",
+        "attributes": {
+          "class": "table table-hover table-striped align-middle border mb-0",
+          "id": "table-tag-id"
+        },
+        "children": [
+          {
+            "tagName": "colgroup",
+            "attributes": {
+              "data-role": "table-colgroup",
+              "id": "table-colgroup-id"
+            },
+            "children": []
+          },
+          {
+            "tagName": "thead",
+            "attributes": {
+              "class": "table-dark",
+              "data-role": "table-header",
+              "id": "table-header-id"
+            },
+            "children": [
+              {
+                "tagName": "tr",
+                "attributes": {
+                  "data-role": "table-header-row",
+                  "id": "table-header-row-id"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tagName": "tbody",
+            "attributes": {
+              "data-role": "table-body",
+              "id": "table-body-id"
+            },
+            "children": []
+          },
+          {
+            "tagName": "tfoot",
+            "attributes": {
+              "data-role": "table-footer",
+              "id": "table-footer-id"
+            },
+            "children": [
+              {
+                "tagName": "tr",
+                "attributes": {
+                  "data-role": "table-footer-row",
+                  "id": "table-footer-row-id"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

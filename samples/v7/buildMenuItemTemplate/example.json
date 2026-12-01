@@ -1,0 +1,19 @@
+{
+  "buildMenuItemTemplate": {
+    "tagName": "li",
+    "attributes": {
+      "class": "nav-item mb-1",
+      "data-role": "menu-item"
+    },
+    "children": [
+      {
+        "tagName": "a",
+        "attributes": {
+          "class": "nav-link text-dark fw-medium",
+          "href": "${href}"
+        },
+        "textContent": "${text}"
+      }
+    ]
+  }
+}

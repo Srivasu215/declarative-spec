@@ -1,0 +1,10 @@
+{
+  "searchHelper": {
+    "tagName": "span",
+    "textContent": "Showing all records",
+    "attributes": {
+      "id": "search-feedback",
+      "class": "badge bg-white text-secondary border px-3 py-2 small fw-normal shadow-sm"
+    }
+  }
+}

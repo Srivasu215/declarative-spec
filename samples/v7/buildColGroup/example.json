@@ -1,0 +1,8 @@
+{
+  "buildColGroup": {
+    "tagName": "col",
+    "attributes": {
+      "width": "${width}"
+    }
+  }
+}

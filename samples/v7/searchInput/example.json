@@ -1,0 +1,34 @@
+{
+  "searchInput": {
+    "tagName": "div",
+    "attributes": {
+      "class": "input-group"
+    },
+    "children": [
+      {
+        "tagName": "span",
+        "attributes": {
+          "class": "input-group-text bg-white"
+        },
+        "children": [
+          {
+            "tagName": "i",
+            "attributes": {
+              "class": "bi bi-search"
+            },
+            "textContent": "🔍"
+          }
+        ]
+      },
+      {
+        "tagName": "input",
+        "attributes": {
+          "type": "text",
+          "id": "tableSearch",
+          "class": "form-control",
+          "placeholder": "Search table..."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "menuCardsBase": {
+    "tagName": "div",
+    "attributes": {
+      "class": "row g-4",
+      "id": "menu-cards-parent-id",
+      "data-role": "menu-cards-parent"
+    },
+    "children": []
+  }
+}

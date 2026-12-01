@@ -1,0 +1,29 @@
+{
+  "searchInputBase": {
+    "tagName": "div",
+    "attributes": {
+      "class": "d-flex align-items-center gap-2",
+      "id": "search-input-base-id"
+    },
+    "children": [
+      {
+        "tagName": "label",
+        "textContent": "${label}",
+        "attributes": {
+          "class": "form-label mb-0 text-nowrap fw-semibold",
+          "for": "${id}",
+          "id": "search-input-label-id"
+        }
+      },
+      {
+        "tagName": "input",
+        "attributes": {
+          "type": "search",
+          "placeholder": "${placeholder}",
+          "class": "form-control",
+          "id": "search-input-field-id"
+        }
+      }
+    ]
+  }
+}

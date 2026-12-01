@@ -1,0 +1,22 @@
+{
+  "buildListGroupItemTemplate": {
+    "tagName": "li",
+    "attributes": {
+      "class": "list-group-item d-flex justify-content-between align-items-center py-3",
+      "data-role": "list-group-item"
+    },
+    "children": [
+      {
+        "tagName": "span",
+        "textContent": "${text}"
+      },
+      {
+        "tagName": "span",
+        "attributes": {
+          "class": "badge bg-primary rounded-pill px-3 py-2"
+        },
+        "textContent": "${badge}"
+      }
+    ]
+  }
+}

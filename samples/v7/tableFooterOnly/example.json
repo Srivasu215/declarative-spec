@@ -1,0 +1,19 @@
+{
+  "tableFooterOnly": {
+    "tagName": "tfoot",
+    "attributes": {
+      "data-role": "table-footer",
+      "id": "table-footer-only-id"
+    },
+    "children": [
+      {
+        "tagName": "tr",
+        "attributes": {
+          "data-role": "table-footer-row",
+          "id": "table-footer-only-footer-row-id"
+        },
+        "children": []
+      }
+    ]
+  }
+}

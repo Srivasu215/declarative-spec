@@ -1,0 +1,49 @@
+{
+  "buildMenuCardItemTemplate": {
+    "tagName": "div",
+    "attributes": {
+      "class": "col-md-4 col-sm-6",
+      "data-role": "menu-card-col"
+    },
+    "children": [
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "card h-100 shadow-sm border rounded-3"
+        },
+        "children": [
+          {
+            "tagName": "div",
+            "attributes": {
+              "class": "card-body p-4 d-flex flex-column"
+            },
+            "children": [
+              {
+                "tagName": "h5",
+                "attributes": {
+                  "class": "card-title fw-bold text-primary mb-2"
+                },
+                "textContent": "${title}"
+              },
+              {
+                "tagName": "p",
+                "attributes": {
+                  "class": "card-text text-muted small flex-grow-1"
+                },
+                "textContent": "${description}"
+              },
+              {
+                "tagName": "a",
+                "attributes": {
+                  "class": "btn btn-outline-primary btn-sm mt-3",
+                  "href": "${href}"
+                },
+                "textContent": "${actionText}"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

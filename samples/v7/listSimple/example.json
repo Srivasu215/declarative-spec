@@ -1,0 +1,11 @@
+{
+  "listSimple": {
+    "tagName": "ul",
+    "attributes": {
+      "class": "list-unstyled mb-0",
+      "id": "list-parent-id",
+      "data-role": "list-parent"
+    },
+    "children": []
+  }
+}

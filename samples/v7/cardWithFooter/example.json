@@ -1,0 +1,36 @@
+{
+  "cardWithFooter": {
+    "tagName": "div",
+    "attributes": {
+      "class": "card shadow-sm border rounded-3",
+      "id": "card-parent-id",
+      "data-role": "card-parent"
+    },
+    "children": [
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "card-header bg-white py-3 fw-bold border-bottom",
+          "data-role": "card-header"
+        },
+        "children": []
+      },
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "card-body p-4",
+          "data-role": "card-body"
+        },
+        "children": []
+      },
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "card-footer bg-light py-3 border-top",
+          "data-role": "card-footer"
+        },
+        "children": []
+      }
+    ]
+  }
+}

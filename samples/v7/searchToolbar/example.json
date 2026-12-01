@@ -1,0 +1,35 @@
+{
+  "searchToolbar": {
+    "tagName": "div",
+    "attributes": {
+      "class": "row mb-3 align-items-center",
+      "data-role": "search-toolbar"
+    },
+    "children": [
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "col-md-4 d-flex align-items-center",
+          "data-role": "search-label-slot"
+        },
+        "children": []
+      },
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "col-md-4 text-center d-flex align-items-center justify-content-center",
+          "data-role": "search-helper-slot"
+        },
+        "children": []
+      },
+      {
+        "tagName": "div",
+        "attributes": {
+          "class": "col-md-4",
+          "data-role": "search-input-slot"
+        },
+        "children": []
+      }
+    ]
+  }
+}

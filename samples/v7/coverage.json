@@ -1,0 +1,714 @@
+{
+  "specVersion": "v7",
+  "specificationCount": 91,
+  "sampleFolderCount": 91,
+  "distinctTagCount": 30,
+  "tags": [
+    "a",
+    "button",
+    "col",
+    "colgroup",
+    "datalist",
+    "div",
+    "form",
+    "h2",
+    "h5",
+    "h6",
+    "header",
+    "i",
+    "img",
+    "input",
+    "label",
+    "li",
+    "ol",
+    "option",
+    "p",
+    "select",
+    "small",
+    "span",
+    "table",
+    "tbody",
+    "td",
+    "tfoot",
+    "th",
+    "thead",
+    "tr",
+    "ul"
+  ],
+  "specifications": [
+    {
+      "name": "buildHeader",
+      "tags": [
+        "th"
+      ]
+    },
+    {
+      "name": "tableSearchBar",
+      "tags": [
+        "div",
+        "h6",
+        "i",
+        "input",
+        "span"
+      ]
+    },
+    {
+      "name": "buildBodyTr",
+      "tags": [
+        "tr"
+      ]
+    },
+    {
+      "name": "buildColGroup",
+      "tags": [
+        "col"
+      ]
+    },
+    {
+      "name": "tableHeaderClickable",
+      "tags": [
+        "span",
+        "th"
+      ]
+    },
+    {
+      "name": "buildFooter",
+      "tags": [
+        "input",
+        "td"
+      ]
+    },
+    {
+      "name": "buildBodyCell",
+      "tags": [
+        "td"
+      ]
+    },
+    {
+      "name": "button",
+      "tags": [
+        "button"
+      ]
+    },
+    {
+      "name": "buttonCell",
+      "tags": [
+        "button",
+        "td"
+      ]
+    },
+    {
+      "name": "optionsButtonCell",
+      "tags": [
+        "button",
+        "td"
+      ]
+    },
+    {
+      "name": "buildOption",
+      "tags": [
+        "option"
+      ]
+    },
+    {
+      "name": "buildSelect",
+      "tags": [
+        "select"
+      ]
+    },
+    {
+      "name": "buildDataList",
+      "tags": [
+        "datalist"
+      ]
+    },
+    {
+      "name": "buildFormField",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "emptyCell",
+      "tags": [
+        "td"
+      ]
+    },
+    {
+      "name": "headerSerialCell",
+      "tags": [
+        "th"
+      ]
+    },
+    {
+      "name": "colGroupForSerial",
+      "tags": [
+        "col"
+      ]
+    },
+    {
+      "name": "colGroupForOption",
+      "tags": [
+        "col"
+      ]
+    },
+    {
+      "name": "headerForOption",
+      "tags": [
+        "th"
+      ]
+    },
+    {
+      "name": "tdWithButtonSaveWarning",
+      "tags": [
+        "button",
+        "td"
+      ]
+    },
+    {
+      "name": "tableSearch",
+      "tags": [
+        "div",
+        "i",
+        "input",
+        "span"
+      ]
+    },
+    {
+      "name": "tableWithSearch",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "tbody",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableSimple",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "tbody",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableWithFooter",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "tbody",
+        "tfoot",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableBodyOnly",
+      "tags": [
+        "table",
+        "tbody"
+      ]
+    },
+    {
+      "name": "tableBodyOnly1",
+      "tags": [
+        "tbody"
+      ]
+    },
+    {
+      "name": "tableFooterOnly",
+      "tags": [
+        "tfoot",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableHeaderOnly",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableHeaderOnly1",
+      "tags": [
+        "colgroup",
+        "table",
+        "tbody",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableHeaderAndFooter",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "tbody",
+        "tfoot",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "selectBase",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "dataListBase",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "dataListSimple",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "selectOptionsOnlyBase",
+      "tags": []
+    },
+    {
+      "name": "searchInputBase",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "formBase",
+      "tags": [
+        "button",
+        "div",
+        "form",
+        "h2"
+      ]
+    },
+    {
+      "name": "formSimple",
+      "tags": [
+        "button",
+        "div",
+        "form",
+        "h2"
+      ]
+    },
+    {
+      "name": "searchToolbar",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "searchLabel",
+      "tags": [
+        "h6"
+      ]
+    },
+    {
+      "name": "searchHelper",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "name": "searchInput",
+      "tags": [
+        "div",
+        "i",
+        "input",
+        "span"
+      ]
+    },
+    {
+      "name": "optionsEditButtonCell",
+      "tags": [
+        "button",
+        "td"
+      ]
+    },
+    {
+      "name": "optionsDeleteButtonCell",
+      "tags": [
+        "button",
+        "td"
+      ]
+    },
+    {
+      "name": "headerForEditOption",
+      "tags": [
+        "th"
+      ]
+    },
+    {
+      "name": "headerForDeleteOption",
+      "tags": [
+        "th"
+      ]
+    },
+    {
+      "name": "colGroupForEditOption",
+      "tags": [
+        "col"
+      ]
+    },
+    {
+      "name": "colGroupForDeleteOption",
+      "tags": [
+        "col"
+      ]
+    },
+    {
+      "name": "tableWithFooterParent",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "tbody",
+        "tfoot",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "tableWithSearchAndFooter",
+      "tags": [
+        "colgroup",
+        "div",
+        "table",
+        "tbody",
+        "tfoot",
+        "thead",
+        "tr"
+      ]
+    },
+    {
+      "name": "accordionSimple",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "accordionFlush",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "buildAccordionItem",
+      "tags": [
+        "button",
+        "div",
+        "h2"
+      ]
+    },
+    {
+      "name": "cardSimple",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "cardWithHeader",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "cardWithFooter",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "cardImageTop",
+      "tags": [
+        "div",
+        "img"
+      ]
+    },
+    {
+      "name": "buildCardBodyTemplate",
+      "tags": [
+        "div",
+        "h5",
+        "p"
+      ]
+    },
+    {
+      "name": "buildCardHeaderTemplate",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "name": "buildCardFooterTemplate",
+      "tags": [
+        "small"
+      ]
+    },
+    {
+      "name": "listSimple",
+      "tags": [
+        "ul"
+      ]
+    },
+    {
+      "name": "listGroup",
+      "tags": [
+        "ul"
+      ]
+    },
+    {
+      "name": "listOrdered",
+      "tags": [
+        "ol"
+      ]
+    },
+    {
+      "name": "menuSimple",
+      "tags": [
+        "ul"
+      ]
+    },
+    {
+      "name": "menuCardsBase",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "name": "buildListItemTemplate",
+      "tags": [
+        "li"
+      ]
+    },
+    {
+      "name": "buildListGroupItemTemplate",
+      "tags": [
+        "li",
+        "span"
+      ]
+    },
+    {
+      "name": "buildMenuItemTemplate",
+      "tags": [
+        "a",
+        "li"
+      ]
+    },
+    {
+      "name": "buildMenuCardItemTemplate",
+      "tags": [
+        "a",
+        "div",
+        "h5",
+        "p"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_hidden",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_text",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_search",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_tel",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_url",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_email",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_password",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_date",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_month",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_week",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_time",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_datetime_local",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_number",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_range",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_color",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_checkbox",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_radio",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_file",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_submit",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_image",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_reset",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "buildFormFieldNative_button",
+      "tags": [
+        "div",
+        "input",
+        "label"
+      ]
+    },
+    {
+      "name": "bootstrapHeader",
+      "tags": [
+        "a",
+        "div",
+        "header",
+        "i",
+        "li",
+        "ul"
+      ]
+    }
+  ]
+}

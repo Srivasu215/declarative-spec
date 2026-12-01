@@ -2074,11 +2074,79 @@ var e = {
 				autofocus: "${autofocus}"
 			}
 		}]
+	},
+	bootstrapHeader: {
+		tagName: "header",
+		children: [{
+			tagName: "div",
+			attributes: { class: "px-3 py-2 text-bg-dark border-bottom" },
+			children: [{
+				tagName: "div",
+				attributes: { class: "container" },
+				children: [{
+					tagName: "div",
+					attributes: { class: "d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start" },
+					children: [{
+						tagName: "a",
+						attributes: {
+							href: "/",
+							class: "d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none",
+							"aria-label": "Bootstrap home"
+						},
+						children: [{
+							tagName: "i",
+							attributes: {
+								class: "bi bi-bootstrap-fill fs-2",
+								"aria-hidden": "true"
+							}
+						}]
+					}, {
+						tagName: "ul",
+						attributes: { class: "nav col-12 col-lg-auto my-2 justify-content-center my-md-0 text-small" },
+						children: [{
+							tagName: "li",
+							children: [{
+								tagName: "a",
+								attributes: {
+									href: "#",
+									class: "nav-link text-secondary text-center"
+								},
+								children: [{
+									tagName: "i",
+									attributes: {
+										class: "bi bi-house fs-4 d-block mx-auto mb-1",
+										"aria-hidden": "true"
+									}
+								}, "Home"]
+							}]
+						}, {
+							tagName: "li",
+							children: [{
+								tagName: "a",
+								attributes: {
+									href: "#",
+									class: "nav-link text-white text-center",
+									id: "renderId",
+									role: "button"
+								},
+								children: [{
+									tagName: "i",
+									attributes: {
+										class: "bi bi-table fs-4 d-block mx-auto mb-1",
+										"aria-hidden": "true"
+									}
+								}, "Render"]
+							}]
+						}]
+					}]
+				}]
+			}]
+		}]
 	}
 }, t = {
 	name: "declarative-spec",
-	version: "1.5.0",
-	specVersion: "v5"
+	version: "1.6.3",
+	specVersion: "v7"
 }, n = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: t,

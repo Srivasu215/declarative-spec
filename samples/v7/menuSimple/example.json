@@ -1,0 +1,11 @@
+{
+  "menuSimple": {
+    "tagName": "ul",
+    "attributes": {
+      "class": "nav nav-pills flex-column bg-white p-3 rounded-3 shadow-sm border",
+      "id": "menu-parent-id",
+      "data-role": "menu-parent"
+    },
+    "children": []
+  }
+}

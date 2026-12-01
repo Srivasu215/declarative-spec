@@ -1,0 +1,10 @@
+{
+  "searchLabel": {
+    "tagName": "h6",
+    "textContent": "Items",
+    "attributes": {
+      "class": "mb-0 fw-semibold text-secondary",
+      "id": "table-title"
+    }
+  }
+}

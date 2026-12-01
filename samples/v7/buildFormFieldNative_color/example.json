@@ -1,0 +1,38 @@
+{
+  "buildFormFieldNative_color": {
+    "tagName": "div",
+    "attributes": {
+      "class": "mb-3"
+    },
+    "children": [
+      {
+        "tagName": "label",
+        "textContent": "${label}",
+        "attributes": {
+          "for": "${columnName}",
+          "class": "form-label fw-semibold"
+        }
+      },
+      {
+        "tagName": "input",
+        "attributes": {
+          "type": "${type}",
+          "id": "${columnName}",
+          "name": "${name}",
+          "class": "form-control",
+          "alpha": "${alpha}",
+          "autocapitalize": "${autocapitalize}",
+          "autocomplete": "${autocomplete}",
+          "colorspace": "${colorspace}",
+          "list": "${list}",
+          "value": "${value}",
+          "disabled": "${disabled}",
+          "form": "${form}",
+          "title": "${title}",
+          "tabindex": "${tabindex}",
+          "autofocus": "${autofocus}"
+        }
+      }
+    ]
+  }
+}

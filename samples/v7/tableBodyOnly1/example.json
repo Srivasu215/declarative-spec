@@ -1,0 +1,10 @@
+{
+  "tableBodyOnly1": {
+    "tagName": "tbody",
+    "attributes": {
+      "data-role": "table-body",
+      "id": "table-body-only-id"
+    },
+    "children": []
+  }
+}

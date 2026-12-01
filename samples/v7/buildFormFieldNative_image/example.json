@@ -1,0 +1,41 @@
+{
+  "buildFormFieldNative_image": {
+    "tagName": "div",
+    "attributes": {
+      "class": "mb-3"
+    },
+    "children": [
+      {
+        "tagName": "label",
+        "textContent": "${label}",
+        "attributes": {
+          "for": "${columnName}",
+          "class": "form-label fw-semibold"
+        }
+      },
+      {
+        "tagName": "input",
+        "attributes": {
+          "type": "${type}",
+          "id": "${columnName}",
+          "name": "${name}",
+          "class": "form-control",
+          "alt": "${alt}",
+          "formaction": "${formaction}",
+          "formenctype": "${formenctype}",
+          "formmethod": "${formmethod}",
+          "formnovalidate": "${formnovalidate}",
+          "formtarget": "${formtarget}",
+          "height": "${height}",
+          "src": "${src}",
+          "width": "${width}",
+          "disabled": "${disabled}",
+          "form": "${form}",
+          "title": "${title}",
+          "tabindex": "${tabindex}",
+          "autofocus": "${autofocus}"
+        }
+      }
+    ]
+  }
+}

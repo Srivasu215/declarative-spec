@@ -83,3 +83,23 @@ Explore, edit, and inspect all tag blueprints live in Monaco:
 ## 📄 License
 
 MIT © [KeshavSoft](https://github.com/keshavsoft)
+
+
+## V7 — Declarative Spec Sample Lab
+
+V7 preserves the V6 catalogue and adds the class-based Bootstrap Header specification. It also introduces a dedicated sample lab: **one isolated folder for every top-level V7 specification entry**.
+
+- [V7 documentation](docs/v7/)
+- [V7 sample catalogue](samples/v7/)
+- [Canonical V7 JSON](src/v7/spec.json)
+- [Published V7 JSON](docs/json/v7/spec.json)
+
+The lab contains 91 individual sample folders covering all 91 catalogue entries and 30 distinct HTML tag names. Each sample loads its own `example.json` over HTTP and renders the declared DOM structure. These are structural usage tests; application-specific behavior such as sorting, data population, and form submission remains with the consuming renderer/application.
+
+Start a local static server from the repository root:
+
+```bash
+npx http-server .
+```
+
+Then open `http://localhost:8080/samples/v7/`.

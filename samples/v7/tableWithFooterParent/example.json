@@ -1,0 +1,71 @@
+{
+  "tableWithFooterParent": {
+    "tagName": "div",
+    "attributes": {
+      "data-role": "table-parent",
+      "id": "table-with-footer-parent-id"
+    },
+    "children": [
+      {
+        "tagName": "table",
+        "attributes": {
+          "class": "table table-hover table-striped align-middle border mb-0",
+          "id": "table-with-footer-id"
+        },
+        "children": [
+          {
+            "tagName": "colgroup",
+            "attributes": {
+              "data-role": "table-colgroup",
+              "id": "table-with-footer-colgroup-id"
+            },
+            "children": []
+          },
+          {
+            "tagName": "thead",
+            "attributes": {
+              "class": "table-dark",
+              "data-role": "table-header",
+              "id": "table-with-footer-header-id"
+            },
+            "children": [
+              {
+                "tagName": "tr",
+                "attributes": {
+                  "data-role": "table-header-row",
+                  "id": "table-with-footer-header-row-id"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tagName": "tbody",
+            "attributes": {
+              "data-role": "table-body",
+              "id": "table-with-footer-body-id"
+            },
+            "children": []
+          },
+          {
+            "tagName": "tfoot",
+            "attributes": {
+              "data-role": "table-footer",
+              "id": "table-with-footer-footer-id"
+            },
+            "children": [
+              {
+                "tagName": "tr",
+                "attributes": {
+                  "data-role": "table-footer-row",
+                  "id": "table-with-footer-footer-row-id"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
