@@ -2484,13 +2484,13 @@
                             "tagName": "a",
                             "attributes": {
                               "href": "#",
-                              "class": "nav-link text-secondary"
+                              "class": "nav-link text-secondary text-center"
                             },
                             "children": [
                               {
                                 "tagName": "i",
                                 "attributes": {
-                                  "class": "bi bi-house d-block mx-auto mb-1",
+                                  "class": "bi bi-house fs-4 d-block mx-auto mb-1",
                                   "aria-hidden": "true"
                                 }
                               },
@@ -2506,7 +2506,7 @@
                             "tagName": "a",
                             "attributes": {
                               "href": "#",
-                              "class": "nav-link text-white",
+                              "class": "nav-link text-white text-center",
                               "id": "renderId",
                               "role": "button"
                             },
@@ -2514,7 +2514,7 @@
                               {
                                 "tagName": "i",
                                 "attributes": {
-                                  "class": "bi bi-table d-block mx-auto mb-1",
+                                  "class": "bi bi-table fs-4 d-block mx-auto mb-1",
                                   "aria-hidden": "true"
                                 }
                               },
