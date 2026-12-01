@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Declarative Spec Studio · V11</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./index.css" rel="stylesheet" />
+</head>
+<body>
+    <main class="container-fluid py-3">
+        <header id="header" class="d-flex flex-wrap align-items-center justify-content-between gap-3 border-bottom pb-3 mb-3">
+            <div>
+                <h1 class="h4 mb-1">Declarative Spec Studio <span class="badge text-bg-primary">V11</span></h1>
+                <p class="text-secondary mb-0">Select a specification key, provide sample data, and render the selected template.</p>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <label class="form-label mb-0" for="specKey">Specification</label>
+                <select id="specKey" class="form-select" aria-label="Select specification key">
+                    <option value="">Loading specification keys…</option>
+                </select>
+                <button id="renderId" type="button" class="btn btn-primary text-nowrap">
+                    <i class="bi bi-play-fill me-1" aria-hidden="true"></i>Render
+                </button>
+            </div>
+        </header>
+        <div id="studioStatus" class="alert alert-info py-2" role="status">Loading V7 specification and sample data…</div>
+        <div class="row g-3">
+            <section class="col-12 col-xl-6">
+                <div class="editor-panel">
+                    <div class="editor-heading"><strong>Complete Declarative Spec JSON</strong><span class="text-secondary small">src/v7/spec.json</span></div>
+                    <div id="editor-left" class="editor-surface"></div>
+                </div>
+            </section>
+            <section class="col-12 col-xl-6">
+                <div class="editor-panel">
+                    <div class="editor-heading"><strong>Sample Data JSON</strong><span class="text-secondary small">data/data.json</span></div>
+                    <div id="editor-right" class="editor-surface"></div>
+                </div>
+            </section>
+        </div>
+        <div class="small text-secondary mt-3">The dropdown is populated from the top-level keys in the left editor. Array data repeats the selected template once per record; <code>${fieldName}</code> tokens are replaced from each record.</div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
+    <script type="module" src="./js/index.js"></script>
+</body>
+</html>

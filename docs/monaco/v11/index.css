@@ -1,0 +1,5 @@
+body { background: #f5f7fa; color: #212529; }
+.editor-panel { background: #fff; border: 1px solid #dee2e6; border-radius: .5rem; overflow: hidden; }
+.editor-heading { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 1rem; border-bottom: 1px solid #dee2e6; }
+.editor-surface { height: 72vh; min-height: 420px; }
+@media (max-width: 1199.98px) { .editor-surface { height: 55vh; } }
