@@ -1,0 +1,11 @@
+{
+  "name": "Bootstrap Header",
+  "specVersion": "v7",
+  "specKey": "bootstrapHeader",
+  "source": "../../../src/v7/spec.json",
+  "sample": "index.html",
+  "sampleData": "bootstrap-header.json",
+  "iconSystem": "Bootstrap Icons CDN",
+  "inlineSvg": false,
+  "interactionId": "renderId"
+}
