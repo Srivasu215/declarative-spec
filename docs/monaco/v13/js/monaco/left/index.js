@@ -1,4 +1,5 @@
-const leftUrl = "../../json/v7/spec.json";
+// const leftUrl = "../../json/v7/spec.json";
+const leftUrl = "https://raw.githubusercontent.com/keshavsoft/declarative-spec/main/docs/json/v7/spec.json";
 
 const startFunc = async () => {
     const response = await fetch(leftUrl);
