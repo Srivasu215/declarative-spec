@@ -1,0 +1,8 @@
+body { background: #f8f9fa; color: #212529; }
+#studioHeader .nav-link { min-width: 76px; }
+#studioHeader .nav-link i { line-height: 1.2; }
+.spec-select { width: min(360px, 55vw); }
+.editor-panel { background: #fff; border: 1px solid #dee2e6; border-radius: .25rem; overflow: hidden; }
+.editor-heading { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .55rem .85rem; border-bottom: 1px solid #dee2e6; }
+.editor-surface { height: 74vh; min-height: 420px; }
+@media (max-width: 991.98px) { .editor-surface { height: 56vh; } .spec-select { flex: 1 1 220px; width: auto; } }

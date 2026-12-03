@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Declarative Spec Studio · V12</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./index.css" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <!-- Original Monaco navigation header: Home and Render remain in their familiar positions. -->
+        <header id="studioHeader">
+            <div class="px-3 py-2 text-bg-dark border-bottom">
+                <div class="container-fluid px-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+                        <a href="#" class="d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none" aria-label="Bootstrap home">
+                            <i class="bi bi-bootstrap-fill fs-2 me-2" aria-hidden="true"></i>
+                        </a>
+                        <ul class="nav col-12 col-lg-auto my-2 justify-content-center my-md-0 text-small">
+                            <li>
+                                <a href="#" class="nav-link text-secondary text-center">
+                                    <i class="bi bi-house fs-4 d-block mx-auto mb-1" aria-hidden="true"></i>
+                                    Home
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link text-white text-center" id="renderId" role="button">
+                                    <i class="bi bi-table fs-4 d-block mx-auto mb-1" aria-hidden="true"></i>
+                                    Render
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- New compact control band, placed below the unchanged navigation concept. -->
+        <section class="container-fluid px-4 py-2 border-bottom bg-body-tertiary" aria-label="Specification controls">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+                <label for="specKey" class="form-label mb-0 me-1">Specification</label>
+                <select id="specKey" class="form-select form-select-sm spec-select" aria-label="Select specification key">
+                    <option value="">Loading specification keys…</option>
+                </select>
+                <button id="renderButton" type="button" class="btn btn-primary btn-sm px-3">
+                    <i class="bi bi-play-fill me-1" aria-hidden="true"></i>Render
+                </button>
+                <span id="studioStatus" class="small text-secondary ms-lg-2" role="status">Loading V7 specification and sample data…</span>
+            </div>
+        </section>
+
+        <!-- Two Monaco editors remain side by side, matching the original V10 workspace. -->
+        <section class="container-fluid px-3 py-3">
+            <div class="row g-3">
+                <div class="col-12 col-lg-6">
+                    <div class="editor-panel">
+                        <div class="editor-heading">
+                            <strong>Complete Declarative Spec JSON</strong>
+                            <span class="text-secondary small"></span>https://raw.githubusercontent.com/keshavsoft/declarative-spec/main/docs/json/v7/spec.json</span>
+                        </div>
+                        <div id="editor-left" class="editor-surface"></div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="editor-panel">
+                        <div class="editor-heading">
+                            <strong>Sample Data JSON</strong>
+                            <span class="text-secondary small">data/data.json</span>
+                        </div>
+                        <div id="editor-right" class="editor-surface"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
+    <script type="module" src="./js/index.js"></script>
+</body>
+</html>
