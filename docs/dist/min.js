@@ -2142,6 +2142,60 @@ var e = {
 				}]
 			}]
 		}]
+	},
+	headerBase: {
+		tagName: "header",
+		children: [{
+			tagName: "div",
+			attributes: { class: "px-3 py-2 text-bg-dark border-bottom" },
+			children: [{
+				tagName: "div",
+				attributes: { class: "container" },
+				children: [{
+					tagName: "div",
+					attributes: { class: "d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start" },
+					children: [{
+						tagName: "a",
+						attributes: {
+							href: "/",
+							class: "d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none",
+							"aria-label": "Bootstrap home"
+						},
+						children: [{
+							tagName: "i",
+							attributes: {
+								class: "bi bi-bootstrap-fill fs-2",
+								"aria-hidden": "true"
+							}
+						}]
+					}, {
+						tagName: "ul",
+						attributes: {
+							class: "nav col-12 col-lg-auto my-2 justify-content-center my-md-0 text-small",
+							"data-role": "header-nav-list"
+						},
+						children: []
+					}]
+				}]
+			}]
+		}]
+	},
+	buildHeaderNavItemTemplate: {
+		tagName: "li",
+		children: [{
+			tagName: "a",
+			attributes: {
+				href: "${href}",
+				class: "nav-link text-white text-center"
+			},
+			children: [{
+				tagName: "i",
+				attributes: {
+					class: "${class}",
+					"aria-hidden": "true"
+				}
+			}, "${label}"]
+		}]
 	}
 }, t = {
 	name: "declarative-spec",
